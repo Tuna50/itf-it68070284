@@ -1,0 +1,28 @@
+body {
+    margin: 0;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 16px;
+    background-color: #1665E5;
+    color: white;
+}
+
+.box {
+    background-color: rgb(219, 216, 211);
+    margin: 50px;
+}
+
+.sys {
+    padding-top: 22px;
+    margin-top: 230px;
+    background-color: rgb(255, 255, 255);
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 50% 50%;
+}
